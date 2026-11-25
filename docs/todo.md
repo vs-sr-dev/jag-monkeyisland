@@ -646,6 +646,13 @@ choice, not wired in.
       bar's music stopped as it should.  The time is mostly the 68000 serializing and
       packing 86 KB and a CRC for the log only (the SD card ~0.4 s): to trim.  Still to see
       on hardware: a save and a load both with music playing.
+   d3. **The SD card as storage, later** (the user: only once the cartridge's own means are
+      used up; online posts speak of "unlimited space"): FRead from the running ROM works
+      (64 KB in ~1 s here; JaguarDocs measured ~215 KB/s on 200 KB), FOpen ~120 ms (one
+      archive read at offsets, FSeek + FRead, rather than a file a resource).  To test:
+      big and many small reads, InitGPURead (asynchronous to the GPU: loads while the game
+      runs; never tried), the GameDrive's 16 x 1 MB banks, what "unlimited" means.  The
+      order for data beyond 6 MB stays: 6 MB, packing, banks, the SD card.
    d. **Saving: a question for the user** (the game is hours long).  MI1 saves through the
       interpreter's own menu (F5, VAR_MAINMENU_KEY 319; ScummVM's original GUI draws it),
       none from the scripts.  Where would a save go on the Jaguar (the cartridge's EEPROM
