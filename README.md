@@ -71,7 +71,7 @@ the game (with scummvm-tools' descumm) for what the interpreter does not handle;
 
 ## Licences
 
-- **GPL-2.0-or-later** ([COPYING](COPYING)): what is transcribed from ScummVM — `csrc/scumm/`
+- **GPL-3.0-or-later** ([COPYING](COPYING)): what is transcribed from ScummVM — `csrc/scumm/`
   (but `keypad.c`), `csrc/ref/`, `csrc/jag/jag_gfx.c`, `src/gpu_room.s`, `tools/scumm_v4.py`,
   `tools/m0_ref.py`.  ScummVM is the legal property of its developers
   (https://www.scummvm.org).  A ROM built from this repository contains GPL code: it is GPL as

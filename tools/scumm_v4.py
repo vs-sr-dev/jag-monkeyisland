@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-2.0-or-later
+# SPDX-License-Identifier: GPL-3.0-or-later
 # Transcribed from ScummVM (https://www.scummvm.org), the legal property of its
 # developers; the port's parts Copyright (c) 2026 Samuele Voltan.  See COPYING.
 """Reader for Monkey Island 1 DOS VGA floppy data (SCUMM v4), and ScummVM's room decoder.

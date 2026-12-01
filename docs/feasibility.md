@@ -51,7 +51,7 @@ Two copies of the **DOS VGA floppy release**, both known to ScummVM by the MD5 o
 
 The game logic is data. A Jaguar SCUMM interpreter that runs the original scripts reproduces the
 gameplay by construction, the same way ScummVM does. **ScummVM is the reference
-implementation and the oracle** (GPL v2+: an engine derived from it is GPL as well, which suits
+implementation and the oracle** (GPL v3+: an engine derived from it is GPL as well, which suits
 a BYOA project).
 
 ---

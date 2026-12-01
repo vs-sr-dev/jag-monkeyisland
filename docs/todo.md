@@ -760,8 +760,8 @@ choice, not wired in.
    68000 every call and every command costs several half-lines; move work to the GPU
    (lists it walks) rather than polishing the C.
 5. **Done at the end of session 10 (the repository made ready to publish, as
-   jag-monkeyisland)**: LICENSE (MIT, Samuele Voltan), COPYING (GPLv2), COPYING.LGPL (LGPL 2.1),
-   an SPDX header in every source file (GPL-2.0-or-later: what is transcribed from ScummVM;
+   jag-monkeyisland)**: LICENSE (MIT, Samuele Voltan), COPYING (GPLv3), COPYING.LGPL (LGPL 2.1),
+   an SPDX header in every source file (GPL-3.0-or-later: what is transcribed from ScummVM;
    LGPL-2.1-or-later: the OPL2 on the DSP, which follows Nuked OPL3: src/dsp_audio.s,
    tools/opl2.py, tools/opl2/opl2_model.c/.h, decided with the user; MIT: the rest, the
    user's other projects' code included), the README rewritten (BYOA, what is needed, the
@@ -770,7 +770,11 @@ choice, not wired in.
    gen_opcodes keeps the committed table without ScummVM's sources.  No game data was ever
    committed (all 56 commits checked).  Before publishing: the history still has this
    machine's paths in old documents and the author's e-mail in every commit (the user's
-   call: a fresh history, or an e-mail to use).  The original text of the item follows.
+   call: a fresh history, or an e-mail to use).  **Corrected on 2026-12-01**: ScummVM has been
+   GPL-3.0-or-later since 2021 (the clone's COPYING at f0e3f05 is the GPLv3, its sources say
+   "version 3 or later"); the transcriptions keep the original licence, so COPYING is now the
+   GPLv3 and the SPDX headers, LICENSE, README and feasibility say GPL-3.0-or-later (session 10
+   had written GPLv2).  The original text of the item follows.
 5 (as written). **Licences, before anything is distributed (the user: MIT for the project's own code, the
    original licence for whatever is transcribed).**  ScummVM is GPLv2-or-later, so what is
    transcribed from it is a derivative and stays GPL, with ScummVM's attribution; a ROM that

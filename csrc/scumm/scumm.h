@@ -1,10 +1,10 @@
-/* SPDX-License-Identifier: GPL-2.0-or-later
+/* SPDX-License-Identifier: GPL-3.0-or-later
  * Transcribed from ScummVM (https://www.scummvm.org), the legal property of its
  * developers; the port's parts Copyright (c) 2026 Samuele Voltan.  See COPYING. */
 /*
  * JaguarMI - a SCUMM v4 interpreter for The Secret of Monkey Island (DOS VGA floppy).
  *
- * Written against ScummVM's SCUMM engine (engines/scumm/, GPL v2+, commit f0e3f05 of
+ * Written against ScummVM's SCUMM engine (engines/scumm/, GPL v3+, commit f0e3f05 of
  * 2026-11-24): every function carries the name of the ScummVM function it transcribes, so the
  * two can be read side by side.  Only the v4 path is kept, and only the ORIGINAL behaviour:
  * ScummVM's workarounds and "enhancements" are left out unless the original interpreter did the
@@ -12,7 +12,7 @@
  *
  * Portable C99: no dynamic allocation, all state in one struct, resources read in place from
  * the game image the platform provides (the PC loads the user's files; the Jaguar reads its
- * cartridge).  This file is GPL v2+ like the code it derives from.
+ * cartridge).  This file is GPL v3+ like the code it derives from.
  */
 #ifndef SCUMM_H
 #define SCUMM_H
